@@ -1,0 +1,72 @@
+{
+    "user_id": "demo_user_combined_001",
+    "genomics": {
+        "description": "Static DNA Traits ",
+        "traits": [
+            {
+                "gene": "APOE",
+                "rsid": "rs429358",
+                "genotype": "TT",
+                "category": "Stress/Neuro",
+                "description": "Alzheimers & Stress Risk (Part 1)",
+                "source_link": "https://www.snpedia.com/index.php/Rs429358",
+                "report_summary": "Normal risk. (e3/e3). No increased Alzheimer's risk."
+            },
+            {
+                "gene": "APOE",
+                "rsid": "rs7412",
+                "genotype": "CC",
+                "category": "Stress/Neuro",
+                "description": "Alzheimers & Stress Risk (Part 2)",
+                "source_link": "https://www.snpedia.com/index.php/Rs7412",
+                "report_summary": "Normal (Part of e3/e3)."
+            },
+            {
+                "gene": "ACTN3",
+                "rsid": "rs1815739",
+                "genotype": "CC",
+                "category": "Movement",
+                "description": "Muscle Type (Sprinter vs Endurance)",
+                "source_link": "https://www.snpedia.com/index.php/Rs1815739",
+                "report_summary": "Sprinter Type. Fast-twitch muscle fibers dominant. Good for power/HIIT."
+            },
+            {
+                "gene": "CYP1A2",
+                "rsid": "rs762551",
+                "genotype": "AC",
+                "category": "Nutrition",
+                "description": "Caffeine Metabolism",
+                "source_link": "https://www.snpedia.com/index.php/Rs762551",
+                "report_summary": "Slow Metabolizer. Caffeine stays in system longer. Limit intake."
+            },
+            {
+                "gene": "MTHFR",
+                "rsid": "rs1801133",
+                "genotype": "GG",
+                "category": "Methylation",
+                "description": "Methylation Efficiency",
+                "source_link": "https://www.snpedia.com/index.php/Rs1801133",
+                "report_summary": "Normal Methylation. Efficient folate processing (100%)."
+            },
+            {
+                "gene": "FOXO3",
+                "rsid": "rs2802292",
+                "genotype": "GG",
+                "category": "Longevity",
+                "description": "Longevity Trait (G=Protective)",
+                "source_link": "https://www.snpedia.com/index.php/Rs2802292",
+                "report_summary": "Longevity Carrier. Associated with healthy aging."
+            }
+        ]
+    },
+    "epigenetics": {
+        "description": "Dynamic Insights",
+        "insights": {
+            "chronological_age": 32,
+            "biological_age_dnam": 50.28,
+            "age_acceleration": 18.28,
+            "horvath_cpgs_matched": 353,
+            "smoking_interpretation": "No strong methylation signature of smoking"
+        }
+    }
+}
